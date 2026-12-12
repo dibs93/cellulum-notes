@@ -12,6 +12,7 @@ baseurl: ""
 
 # Cross-Site Variabel Used in Header, Footer & Article CTA Boxes
 main_observatory_url: "https://cellulum.in"
+tools_url: "https://tools.cellulum.in"
 topmate_chai_url: "https://topmate.io/cellulum/2410801"
 
 # Timezone & Publishing Rules (Prevents UTC build lag from hiding new posts)
