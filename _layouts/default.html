@@ -14,7 +14,35 @@
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%2310b981'/%3E%3Cstop offset='50%25' stop-color='%2306b6d4'/%3E%3Cstop offset='100%25' stop-color='%231d4ed8'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M 76 25 A 37 37 0 1 0 76 75' fill='none' stroke='url(%23g)' stroke-width='15' stroke-linecap='round'/%3E%3Ccircle cx='50' cy='50' r='13' fill='url(%23g)'/%3E%3Cpath d='M 29 42 A 22 22 0 0 1 39 29' fill='none' stroke='%2314b8a6' stroke-width='5' stroke-linecap='round'/%3E%3Cpath d='M 55 28 A 22 22 0 0 1 64 33' fill='none' stroke='%2306b6d4' stroke-width='5' stroke-linecap='round'/%3E%3Cpath d='M 29 58 A 22 22 0 0 0 37 69' fill='none' stroke='%230284c7' stroke-width='5' stroke-linecap='round'/%3E%3Cpath d='M 54 72 A 22 22 0 0 0 64 67' fill='none' stroke='%231d4ed8' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
 
   <style>
-    /* Topmate Buy Me a Chai Header Pill */
+    /* Header Ecosystem & Chai Pills */
+    .site-nav {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.65rem 0.9rem;
+    }
+
+    .site-nav .btn-tools {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      background: rgba(99, 102, 241, 0.14);
+      color: #6366f1 !important;
+      border: 1px solid rgba(99, 102, 241, 0.38);
+      padding: 0.38rem 0.8rem;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.84rem;
+      text-decoration: none;
+      transition: transform 0.15s ease, background 0.2s ease, color 0.2s ease;
+      white-space: nowrap;
+    }
+    .site-nav .btn-tools:hover {
+      background: #4f46e5;
+      color: #ffffff !important;
+      transform: translateY(-1px);
+    }
+
     .site-nav .btn-chai-nav {
       display: inline-flex;
       align-items: center;
@@ -24,7 +52,7 @@
       padding: 0.4rem 0.85rem;
       border-radius: 999px;
       font-weight: 700;
-      font-size: 0.85rem;
+      font-size: 0.84rem;
       text-decoration: none;
       box-shadow: 0 2px 8px rgba(217, 119, 6, 0.25);
       transition: transform 0.15s ease, box-shadow 0.2s ease;
@@ -35,6 +63,40 @@
       box-shadow: 0 4px 12px rgba(217, 119, 6, 0.4);
       color: #ffffff !important;
     }
+
+    /* Unified 3-Site Ecosystem Footer */
+    .footer-inner {
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+    }
+    .footer-top-row,
+    .footer-bottom-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.65rem 1.25rem;
+    }
+    .footer-bottom-row {
+      padding-top: 0.75rem;
+      border-top: 1px solid rgba(148, 163, 184, 0.22);
+    }
+    .footer-ecosystem {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.5rem 1rem;
+      font-size: 0.84rem;
+      font-weight: 700;
+    }
+    .footer-ecosystem a {
+      text-decoration: none;
+    }
+    .footer-ecosystem a.eco-obs { color: #10b981; }
+    .footer-ecosystem a.eco-notes { color: #0ea5e9; }
+    .footer-ecosystem a.eco-tools { color: #6366f1; }
+    .footer-ecosystem a:hover { text-decoration: underline; }
 
     /* Prevent wide MathJax equations from breaking mobile layout */
     mjx-container[jax="CHTML"][display="true"] {
@@ -59,15 +121,18 @@
       <a href="{{ '/' | relative_url }}" class="brand">
         <span class="brand-main">Cellulum</span> <span class="brand-badge">Notes</span>
       </a>
-      <nav class="site-nav">
+      <nav class="site-nav" aria-label="Primary Navigation">
         <a href="{{ '/' | relative_url }}">Articles</a>
         <a href="{{ '/resources.html' | relative_url }}">PYQ &amp; Bundles</a>
         <a href="{{ '/about.html' | relative_url }}">About</a>
+        <a href="{{ site.main_observatory_url | default: 'https://cellulum.in' }}" class="btn-observatory" target="_blank" rel="noopener noreferrer">
+          🔬 Observatory ↗
+        </a>
+        <a href="{{ site.tools_url | default: 'https://tools.cellulum.in' }}" class="btn-tools" target="_blank" rel="noopener noreferrer" title="Sanger, BLAST, Alignment &amp; Wet-Lab Calculators">
+          🧬 Bio-Tools ↗
+        </a>
         <a href="https://topmate.io/cellulum/2410801" class="btn-chai-nav" target="_blank" rel="noopener noreferrer" title="Support Cellulum &amp; Get the 1-Page CSIR NET Formula Sheet PDF">
           ☕ Buy a Chai
-        </a>
-        <a href="{{ site.main_observatory_url | default: 'https://cellulum.in' }}" class="btn-observatory" target="_blank" rel="noopener noreferrer">
-          🔬 Interactive Observatory ↗
         </a>
       </nav>
     </div>
@@ -79,15 +144,27 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p>&copy; {{ "now" | date: "%Y" }} Cellulum Notes. Independent Life Sciences Educational Resource.</p>
-      <div class="footer-links">
-        <a href="{{ '/about.html' | relative_url }}">About Us</a>
-        <a href="{{ '/resources.html' | relative_url }}">Free PYQ Vault</a>
-        <a href="https://cellulum.in/#bundles" target="_blank" rel="noopener noreferrer">Premium Bundles</a>
-        <a href="https://topmate.io/cellulum/2410801" target="_blank" rel="noopener noreferrer">☕ Buy Us a Chai (+ Bonus PDF)</a>
-        <a href="{{ '/privacy.html' | relative_url }}">Privacy Policy</a>
-        <a href="{{ '/contact.html' | relative_url }}">Contact</a>
-        <a href="{{ site.main_observatory_url | default: 'https://cellulum.in' }}" target="_blank" rel="noopener noreferrer">Cellulum Main Site</a>
+      <div class="footer-top-row">
+        <p style="margin: 0;">&copy; {{ "now" | date: "%Y" }} <strong>Cellulum Notes</strong> &middot; Independent Life Sciences Educational Resource.</p>
+        <nav class="footer-ecosystem" aria-label="Cellulum Ecosystem">
+          <a href="{{ site.main_observatory_url | default: 'https://cellulum.in' }}" class="eco-obs" target="_blank" rel="noopener noreferrer">Observatory (cellulum.in)</a>
+          <a href="{{ '/' | relative_url }}" class="eco-notes">CSIR NET Notes (notes.cellulum.in)</a>
+          <a href="{{ site.tools_url | default: 'https://tools.cellulum.in' }}" class="eco-tools" target="_blank" rel="noopener noreferrer">Bio-Tools (tools.cellulum.in)</a>
+        </nav>
+      </div>
+
+      <div class="footer-bottom-row">
+        <div class="footer-links">
+          <a href="https://cellulum.in/textbook/textbook.html" target="_blank" rel="noopener noreferrer">Interactive Textbook</a>
+          <a href="{{ '/resources.html' | relative_url }}">Free PYQ Vault</a>
+          <a href="https://cellulum.in/#bundles" target="_blank" rel="noopener noreferrer">Premium Bundles</a>
+          <a href="{{ '/about.html' | relative_url }}">About Us</a>
+          <a href="{{ '/privacy.html' | relative_url }}">Privacy Policy</a>
+          <a href="{{ '/contact.html' | relative_url }}">Contact</a>
+        </div>
+        <a href="https://topmate.io/cellulum/2410801" target="_blank" rel="noopener noreferrer" style="color: #d97706; font-weight: 700; text-decoration: none; font-size: 0.84rem;">
+          ☕ Support Cellulum — Buy Us a Chai (+ Bonus PDF)
+        </a>
       </div>
     </div>
   </footer>
