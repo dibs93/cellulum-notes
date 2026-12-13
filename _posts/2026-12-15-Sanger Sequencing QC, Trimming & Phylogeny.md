@@ -1,6 +1,6 @@
 ---
 title: "Sanger Sequencing QC, Mott Quality Trimming, BLAST & Phylogenetic Trees"
-date: 2026-12-14
+date: 2026-12-15
 slug: "sanger-sequencing-qc-mott-trimming-phylogeny-guide"
 description: "Learn how to evaluate Sanger .ab1 chromatograms using Phred scores, apply Mott quality trimming, run NCBI BLAST, and build Neighbor-Joining phylogenetic trees in Cellulum Tools."
 tags: ["Sanger Sequencing", "Bioinformatics", "Phylogenetics", "BLAST", "Cellulum Tools"]
