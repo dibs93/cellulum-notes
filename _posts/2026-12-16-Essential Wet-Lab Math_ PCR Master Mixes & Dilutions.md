@@ -1,6 +1,6 @@
 ---
 title: "Essential Wet-Lab Math: PCR Master Mixes, C1V1 Dilutions & Serial Dilution Planning"
-date: 2026-12-14
+date: 2026-12-16
 slug: "pcr-master-mix-c1v1-serial-dilution-guide"
 description: "Practical bench formulas for PCR/qPCR master mix scaling with overage, C1V1 stock dilutions, buffer molarity, and tube-by-tube serial dilution protocols using Cellulum Tools."
 tags: ["PCR", "Wet-Lab Math", "Serial Dilution", "Master Mix", "Cellulum Tools"]
