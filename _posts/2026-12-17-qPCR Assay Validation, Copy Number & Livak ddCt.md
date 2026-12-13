@@ -1,6 +1,6 @@
 ---
 title: "qPCR Assay Validation: Oligo Tm, Copy Number, Standard Curve Efficiency & Livak 2^-ΔΔCt"
-date: 2026-12-14
+date: 2026-12-17
 slug: "qpcr-validation-oligo-tm-copy-number-efficiency-ddct"
 description: "Complete qPCR validation guide covering primer/probe Tm and 3' dimer checks, nucleic acid copy number conversion, MIQE standard curve efficiency, and Livak 2^-ΔΔCt fold-change math."
 tags: ["qPCR", "MIQE", "Oligo QC", "Copy Number", "Livak Method", "Cellulum Tools"]
