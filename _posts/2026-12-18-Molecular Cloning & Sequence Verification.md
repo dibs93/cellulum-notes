@@ -1,6 +1,6 @@
 ---
 title: "Molecular Cloning & Sequence Verification: ORFs, Restriction Digests, Ligation Math & In-Silico PCR"
-date: 2026-12-14
+date: 2026-12-18
 slug: "molecular-cloning-orf-restriction-digest-ligation-insilico-pcr"
 description: "Step-by-step molecular cloning verification guide: reverse-complement, 6-frame ORF protein MW, linear vs. circular restriction digest gels, 3:1 ligation math, and in-silico colony PCR."
 tags: ["Molecular Cloning", "Restriction Digest", "ORF Finder", "Ligation", "In-Silico PCR", "Cellulum Tools"]
